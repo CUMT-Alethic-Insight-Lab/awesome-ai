@@ -277,7 +277,7 @@ This list is a **reference map**, not a study plan. If you are new to the lab, s
 | [Forecasting: Principles and Practice](https://otexts.com/fpp3/) | 公开教材，覆盖时间序列基线、统计模型与预测验证。 |
 | [sktime](https://www.sktime.net/) | 与 sklearn 接口相容的时间序列学习框架。 |
 | [GluonTS](https://github.com/awslabs/gluonts) | 提供概率时间序列模型与评估工具。 |
-| [statsmodels](https://www.statsmodels.org/stable/) | 提供 ARIMA、状态空间与统计检验的 Python 库。 |
+| [statsmodels](https://github.com/statsmodels/statsmodels) | 提供 ARIMA、状态空间与统计检验的 Python 库。 |
 | [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) | 作者公开草稿，覆盖语音、NLP 与序列建模。 |
 | [Torchaudio Documentation](https://docs.pytorch.org/audio/stable/) | 官方音频处理文档；2.8 起进入维护期，编解码能力已转向 TorchCodec。 |
 | [ESPnet](https://github.com/espnet/espnet) | 面向语音识别、合成与音频处理的研究工具包。 |
