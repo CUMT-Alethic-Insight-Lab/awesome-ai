@@ -263,7 +263,7 @@ This list is a **reference map**, not a study plan. If you are new to the lab, s
 | [Graph Convolutional Networks](https://arxiv.org/abs/1609.02907) | 以图结构上的邻居传播进行半监督节点分类。 |
 | [Graph Attention Networks](https://arxiv.org/abs/1710.10903) | 用注意力为邻居分配权重的图网络代表作。 |
 | [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/) | PyTorch 图学习库，提供消息传递、数据集与示例。 |
-| [Deep Graph Library](https://www.dgl.ai/) | 面向多种后端的图神经网络开发框架。 |
+| [Deep Graph Library](https://github.com/dmlc/dgl) | 面向多种后端的图神经网络开发框架。 |
 | [Matrix Factorization Techniques for Recommender Systems](https://ieeexplore.ieee.org/document/5197422) | 讲隐反馈与矩阵分解推荐的经典综述。 |
 | [Neural Collaborative Filtering](https://arxiv.org/abs/1708.05031) | 用神经网络建模用户—物品交互的推荐方法。 |
 | [Microsoft Recommenders](https://github.com/recommenders-team/recommenders) | 提供召回、排序、评估notebook与工程示例。 |
