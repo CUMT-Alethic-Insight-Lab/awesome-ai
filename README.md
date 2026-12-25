@@ -263,7 +263,7 @@ This list is a **reference map**, not a study plan. If you are new to the lab, s
 | [Graph Convolutional Networks](https://arxiv.org/abs/1609.02907) | 以图结构上的邻居传播进行半监督节点分类。 |
 | [Graph Attention Networks](https://arxiv.org/abs/1710.10903) | 用注意力为邻居分配权重的图网络代表作。 |
 | [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/) | PyTorch 图学习库，提供消息传递、数据集与示例。 |
-| [Deep Graph Library](https://www.dgl.ai/) | 面向多种后端的图神经网络开发框架。 |
+| [Deep Graph Library](https://github.com/dmlc/dgl) | 面向多种后端的图神经网络开发框架。 |
 | [Matrix Factorization Techniques for Recommender Systems](https://ieeexplore.ieee.org/document/5197422) | 讲隐反馈与矩阵分解推荐的经典综述。 |
 | [Neural Collaborative Filtering](https://arxiv.org/abs/1708.05031) | 用神经网络建模用户—物品交互的推荐方法。 |
 | [Microsoft Recommenders](https://github.com/recommenders-team/recommenders) | 提供召回、排序、评估notebook与工程示例。 |
@@ -277,7 +277,7 @@ This list is a **reference map**, not a study plan. If you are new to the lab, s
 | [Forecasting: Principles and Practice](https://otexts.com/fpp3/) | 公开教材，覆盖时间序列基线、统计模型与预测验证。 |
 | [sktime](https://www.sktime.net/) | 与 sklearn 接口相容的时间序列学习框架。 |
 | [GluonTS](https://github.com/awslabs/gluonts) | 提供概率时间序列模型与评估工具。 |
-| [statsmodels](https://www.statsmodels.org/) | 提供 ARIMA、状态空间与统计检验的 Python 库。 |
+| [statsmodels](https://github.com/statsmodels/statsmodels) | 提供 ARIMA、状态空间与统计检验的 Python 库。 |
 | [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) | 作者公开草稿，覆盖语音、NLP 与序列建模。 |
 | [Torchaudio Documentation](https://docs.pytorch.org/audio/stable/) | 官方音频处理文档；2.8 起进入维护期，编解码能力已转向 TorchCodec。 |
 | [ESPnet](https://github.com/espnet/espnet) | 面向语音识别、合成与音频处理的研究工具包。 |
@@ -292,7 +292,7 @@ This list is a **reference map**, not a study plan. If you are new to the lab, s
 | [LeRobot](https://github.com/huggingface/lerobot) | 提供机器人数据、策略、仿真与硬件示例。 |
 | [MuJoCo](https://mujoco.org/) | 用于机器人与生物力学研究的物理模拟器。 |
 | [Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 基于 Isaac Sim 的机器人学习仿真框架。 |
-| [AlphaFold2](https://www.nature.com/articles/s41586-021-03819-2) | 结合序列与结构先验的高精度蛋白结构预测研究。 |
+| [AlphaFold2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/) | 结合序列与结构先验的高精度蛋白结构预测研究。 |
 | [DeepChem](https://github.com/deepchem/deepchem) | 面向药物发现、材料与化学数据的机器学习库。 |
 | [TorchGeo](https://github.com/torchgeo/torchgeo) | 提供地理空间数据集、采样器与遥感模型工具。 |
 | [Radiant Earth · Source Cooperative](https://source.coop/radiantearth) | 提供原 Radiant MLHub 等地理空间开放训练数据。 |
